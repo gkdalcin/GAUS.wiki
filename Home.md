@@ -7,4 +7,4 @@ GAUS works by loading a Python script into QGIS that enables you to use its inte
 In the following links, you can follow the step-by-step tutorial of how to use GAUS:
 * [Preparing Input Shapefiles](https://github.com/gkdalcin/GAUS/wiki/Preparing-Input-Shapefiles)
 * [Installing GAUS in QGIS](https://github.com/gkdalcin/GAUS/wiki/Installing-GAUS-in-QGIS)
-* [Executing an Analysis with GAUS (Points + Lines)](https://github.com/gkdalcin/GAUS/wiki/Executing-an-Analysis-with-GAUS-(Points---Lines))
+* [Executing an Analysis with GAUS (Points + Lines)](https://github.com/gkdalcin/GAUS/wiki/Executing-an-Analysis-with-GAUS-(Points-and-Lines))
