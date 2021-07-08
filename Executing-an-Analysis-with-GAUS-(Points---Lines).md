@@ -3,3 +3,15 @@ To perform an analysis with GAUS, it is useful to have some shapefile already in
 <p align="center">
 <img src="https://github.com/gkdalcin/images/blob/main/analysis-01.png" width="650">
 </p>
+
+As a result, the GAUS parameter setting window will open.
+
+<p align="center">
+<img src="https://github.com/gkdalcin/images/blob/main/analysis-02.png" width="650">
+</p>
+
+Before running the analysis, you must fill in the parameters in this window as defined below.
+
+In the **Lines** field, you must indicate the shapefile that contains the geometry of the lines of the system to be analyzed. Likewise, in the **Points** field, you must indicate the shapefile that contains the geometry of the network points.
+
+The **Analysis Type** field indicates how the distance between points will be computed. In topological analyses, the distance is considered equal to one unit between each pair of neighbouring points. In geodetic analysis, the real distances measured in QGIS are used.
