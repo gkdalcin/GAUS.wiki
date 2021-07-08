@@ -20,4 +20,10 @@ In the **Metrics to be Computed** field, you must select at least one of the met
 
 In the **Analysis Radius** field, you can indicate a maximum distance that a pair of points can present for them to be considered in the analysis. By using the default value (0.0), all pairs of points are considered in the analysis regardless of the distance between them.
 
-In the **Impedance of Lines** field - which is optional - you can select a field from the Lines shapefile containing a numerical value for each line that will multiply the distance between the pair of points connected by that line (regardless if the analysis is topological or geodetic).
+In the **Impedance of Lines** field - which is optional - you can select a field from the Lines shapefile containing a numerical value for each line that will multiply the distance between the pair of points connected by that line (regardless if the analysis is topological or geodetic). If you leave this field blank, all impedance will be defined as 1.
+
+In the **Load, Supply and Demand in Points** fields, you can select a field from the Points shapefile that will act as a weighting for the metrics calculation.
+
+The **Distance Precision** field presents the maximum distance between a point and the end of a line for them to be considered connected. It helps to ignore occasional offsets that may occur between the shapefiles of Lines and Points.
+
+The **Create New Shapefile for Results?** enables you to choose a directory inside your computer where a new shapefile will be saved containing the results of the analysis. If you leave this field blank, the results will be inserted in the attributes table of the input Points shapefile. 
