@@ -28,5 +28,6 @@ For **networks composed only of lines**, the user must draw the system bearing i
 When choosing the overlapping ends alternative, one must be aware that line crossings are not recognized as connections. In the same way, when choosing the crossing lines alternative, two lines with overlapping ends are not considered to be connected.
 
 <p align="center">
-Previous Section: <a href="https://github.com/gkdalcin/GAUS/wiki">Home</a>           Next Section: <a href="https://github.com/gkdalcin/GAUS/wiki/Installing-GAUS-in-QGIS">Installing GAUS in QGIS</a>
+Next Section: <a href="https://github.com/gkdalcin/GAUS/wiki/Installing-GAUS-in-QGIS">Installing GAUS in QGIS</a>
+Previous Section: <a href="https://github.com/gkdalcin/GAUS/wiki">Home</a>
 </p>
