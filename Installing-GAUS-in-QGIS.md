@@ -9,3 +9,15 @@ Afterwards, you must click on the _Toolbox_ option.
 <p align="center">
 <img src="https://github.com/gkdalcin/images/blob/main/instructions-02.png" width="650">
 </p>
+
+As a result, a toolbox will open on the right side of the workspace.
+
+<p align="center">
+<img src="https://github.com/gkdalcin/images/blob/main/instructions-03.png" width="650">
+</p>
+
+You must click on the Python icon located at the top of the toolbox.
+
+<p align="center">
+<img src="https://github.com/gkdalcin/images/blob/main/instructions-04.png" width="650">
+</p>
