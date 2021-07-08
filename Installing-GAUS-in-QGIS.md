@@ -31,5 +31,5 @@ Next, you must click on the _Add Script to Toolbox_ option.
 And then you should select the GAUS files in the directory of your computer where they are saved.
 
 <p align="center">
-<img src="https://github.com/gkdalcin/images/blob/main/instructions-04.png" width="650">
+<img src="https://github.com/gkdalcin/images/blob/main/instructions-06.png" width="650">
 </p>
