@@ -15,3 +15,7 @@ Before running the analysis, you must fill in the parameters in this window as d
 In the **Lines** field, you must indicate the shapefile that contains the geometry of the lines of the system to be analyzed. Likewise, in the **Points** field, you must indicate the shapefile that contains the geometry of the network points.
 
 The **Analysis Type** field indicates how the distance between points will be computed. In topological analyses, the distance is considered equal to one unit between each pair of neighbouring points. In geodetic analysis, the real distances measured in QGIS are used.
+
+In the **Metrics to be Computed** field, you must select at least one of the metrics that GAUS calculates.
+
+In the **Analysis Radius** field, you can indicate a maximum distance that a pair of points can present for them to be considered in the analysis. By using the default value (0.0), all pairs of points are considered in the analysis regardless of the distance between them.  
