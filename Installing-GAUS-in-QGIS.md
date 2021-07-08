@@ -43,5 +43,5 @@ Finally, you should see in the _Scripts_ tab of the Toolbox a new tab called _GA
 Now GAUS is available to be used in QGIS and you can run analyzes as shown in the _Executing Analyzes with GAUS_ section.
 
 <p align="center">
-Previous Section: [Preparing Input Shapefiles](https://github.com/gkdalcin/GAUS/wiki/Preparing-Input-Shapefiles)           Next Section: XXXXXXXX
+Previous Section: <a href="https://github.com/gkdalcin/GAUS/wiki/Preparing-Input-Shapefiles">Preparing Input Shapefiles</a>           Next Section: XXXXXXXX
 </p>
