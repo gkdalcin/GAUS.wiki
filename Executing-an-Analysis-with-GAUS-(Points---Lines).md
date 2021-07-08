@@ -18,4 +18,6 @@ The **Analysis Type** field indicates how the distance between points will be co
 
 In the **Metrics to be Computed** field, you must select at least one of the metrics that GAUS calculates.
 
-In the **Analysis Radius** field, you can indicate a maximum distance that a pair of points can present for them to be considered in the analysis. By using the default value (0.0), all pairs of points are considered in the analysis regardless of the distance between them.  
+In the **Analysis Radius** field, you can indicate a maximum distance that a pair of points can present for them to be considered in the analysis. By using the default value (0.0), all pairs of points are considered in the analysis regardless of the distance between them.
+
+In the **Impedance of Lines** field - which is optional - you can select a field from the Lines shapefile containing a numerical value for each line that will multiply the distance between the pair of points connected by that line (regardless if the analysis is topological or geodetic).
