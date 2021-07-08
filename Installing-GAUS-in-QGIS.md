@@ -21,3 +21,9 @@ You must click on the Python icon located at the top of the toolbox.
 <p align="center">
 <img src="https://github.com/gkdalcin/images/blob/main/instructions-04.png" width="650">
 </p>
+
+Next, you must click on the _Open Existing Script_ option.
+
+<p align="center">
+<img src="https://github.com/gkdalcin/images/blob/main/instructions-05.png" width="650">
+</p>
