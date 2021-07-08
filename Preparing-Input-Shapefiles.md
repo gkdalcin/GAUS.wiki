@@ -15,3 +15,12 @@ Occasional offsets between the shapefiles can be ignored by using the precision 
 <p align="center">
 <img src="https://github.com/gkdalcin/images/blob/main/diagramas_site-07.png" width="650">
 </p>
+
+For **networks composed only of lines**, the user must draw the system bearing in mind that one of the following connection rules will have to be defined in GAUS execution window: 
+* only lines with coincident ends are connected;
+* only lines that cross are connected;
+* or both of the above cases being considered simultaneously.
+
+<p align="center">
+<img src="https://github.com/gkdalcin/images/blob/main/diagramas_site-08.png" width="650">
+</p>
