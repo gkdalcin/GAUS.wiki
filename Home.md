@@ -6,3 +6,4 @@ GAUS works by loading a Python script into QGIS that enables you to use its inte
 
 In the following links, you can follow the step-by-step use of GAUS:
 * [Preparing Input Shapefiles](https://github.com/gkdalcin/GAUS/wiki/Preparing-Input-Shapefiles)
+* [Installing GAUS in QGIS](https://github.com/gkdalcin/GAUS/wiki/Installing-GAUS-in-QGIS)
