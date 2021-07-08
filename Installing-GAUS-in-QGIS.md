@@ -22,8 +22,14 @@ You must click on the Python icon located at the top of the toolbox.
 <img src="https://github.com/gkdalcin/images/blob/main/instructions-04.png" width="650">
 </p>
 
-Next, you must click on the _Open Existing Script_ option.
+Next, you must click on the _Add Script to Toolbox_ option.
 
 <p align="center">
-<img src="https://github.com/gkdalcin/images/blob/main/instructions-05.png" width="650">
+<img src="https://github.com/gkdalcin/images/blob/main/instructions-05a.png" width="650">
+</p>
+
+And then you should select the GAUS files in the directory of your computer where they are saved.
+
+<p align="center">
+<img src="https://github.com/gkdalcin/images/blob/main/instructions-04.png" width="650">
 </p>
