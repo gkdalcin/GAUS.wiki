@@ -3,3 +3,9 @@ GAUS receives as input one or two shapefiles containing the geometry of a networ
 <p align="center">
 <img src="https://github.com/gkdalcin/images/blob/main/diagramas_site-01.png" width="650">
 </p>
+
+For **Point + Lines Networks**, the points must be drawn over the ends of the lines. Even though lines can have more than two vertices, only the ends will be considered for defining connections.
+
+<p align="center">
+<img src="https://github.com/gkdalcin/images/blob/main/diagramas_site-06.png" width="650">
+</p>
