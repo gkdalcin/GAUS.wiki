@@ -1,0 +1,1 @@
+![](https://github.com/gkdalcin/images/blob/main/logo_grupo-01.png)
