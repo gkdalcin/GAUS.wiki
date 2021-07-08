@@ -1,3 +1,3 @@
 GAUS receives as input one or two shapefiles containing the geometry of a network. This geometry can be drawn in two ways: a network composed of points and lines - in which two shapefiles are required, one for the points and another for the lines - or a network composed only of lines, for which only a single shapefile containing such lines is required.
 
-<img src="https://github.com/gkdalcin/images/blob/main/diagramas_site-01.png" width="800" style="vertical-align:middle">
+<img src="https://github.com/gkdalcin/images/blob/main/diagramas_site-01.png" width="650" style="vertical-align:middle">
