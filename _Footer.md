@@ -1,1 +1,1 @@
-<img src="https://github.com/gkdalcin/images/blob/main/logo_grupo-01.png" width="150"> 
+<img src="https://github.com/gkdalcin/images/blob/main/logo_grupo-01.png" width="125"> 
