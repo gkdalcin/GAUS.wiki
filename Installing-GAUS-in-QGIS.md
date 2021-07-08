@@ -1,4 +1,4 @@
-GAUS consists of two Python files that need to be loaded into QGIS in order for them to be used. To do this, you must first click on the _Processing_ option in QGIS Main Menu.
+GAUS consists of two Python files that need to be loaded into QGIS for them to be used. To do this, you must first click on the _Processing_ option in QGIS Main Menu.
 
 <p align="center">
 <img src="https://github.com/gkdalcin/images/blob/main/instructions-01.png" width="650">
@@ -28,8 +28,20 @@ Next, you must click on the _Add Script to Toolbox_ option.
 <img src="https://github.com/gkdalcin/images/blob/main/instructions-05a.png" width="650">
 </p>
 
-And then you should select the GAUS files in the directory of your computer where they are saved.
+And then, you should select the GAUS files in the directory of your computer where they are saved.
 
 <p align="center">
 <img src="https://github.com/gkdalcin/images/blob/main/instructions-06.png" width="650">
+</p>
+
+Finally, you should see in the _Scripts_ tab of the Toolbox a new tab called _GAUS v1.1_, inside which are located the GAUS scripts you selected in the previous step.
+
+<p align="center">
+<img src="https://github.com/gkdalcin/images/blob/main/instructions-07.png" width="650">
+</p>
+
+Now GAUS is available to be used in QGIS and you can run analyzes as shown in the _Executing Analyzes with GAUS_ section.
+
+<p align="center">
+Previous Section: [Preparing Input Shapefiles](https://github.com/gkdalcin/GAUS/wiki/Preparing-Input-Shapefiles)           Next Section: XXXXXXXX
 </p>
