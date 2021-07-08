@@ -29,5 +29,6 @@ When choosing the overlapping ends alternative, one must be aware that line cros
 
 <p align="center">
 Next Section: <a href="https://github.com/gkdalcin/GAUS/wiki/Installing-GAUS-in-QGIS">Installing GAUS in QGIS</a>
+
 Previous Section: <a href="https://github.com/gkdalcin/GAUS/wiki">Home</a>
 </p>
