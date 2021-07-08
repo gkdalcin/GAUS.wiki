@@ -25,7 +25,7 @@ For **networks composed only of lines**, the user must draw the system bearing i
 <img src="https://github.com/gkdalcin/images/blob/main/diagramas_site-08.png" width="650">
 </p>
 
-One must be aware that, when choosing the overlapping ends alternative, line crossings are not recognized as connections. In the same way, when choosing the line crossing alternative, two lines with overlapping ends are not considered to be connected.
+When choosing the overlapping ends alternative, one must be aware that line crossings are not recognized as connections. In the same way, when choosing the crossing lines alternative, two lines with overlapping ends are not considered to be connected.
 
 <p align="center">
 Previous Section: XXXXXXX           Next Section: XXXXXXXX
