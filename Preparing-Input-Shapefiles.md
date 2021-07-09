@@ -10,7 +10,7 @@ For **Point + Lines Networks**, the points must be drawn over the ends of the li
 <img src="https://github.com/gkdalcin/images/blob/main/diagramas_site-06.png" width="650">
 </p>
 
-Occasional offsets between the shapefiles can be ignored by using the precision parameter of the GAUS execution window (see XXXXXXXXXXXX).
+Occasional offsets between the shapefiles can be ignored by using the precision parameter of the GAUS execution window (see [Executing an Analysis](https://github.com/gkdalcin/GAUS/wiki/Executing-an-Analysis-with-GAUS-(Points-and-Lines))).
 
 <p align="center">
 <img src="https://github.com/gkdalcin/images/blob/main/diagramas_site-07.png" width="650">
