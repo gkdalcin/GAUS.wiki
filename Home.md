@@ -13,3 +13,4 @@ In the following links, you can follow the step-by-step tutorial of how to use G
 * [Executing an Analysis with GAUS (Only Lines)](https://github.com/gkdalcin/GAUS/wiki/Executing-an-Analysis-with-GAUS-(Only-Lines))
 * [Definition of GAUS Output Metrics](https://github.com/gkdalcin/GAUS/wiki/Definition-of-GAUS-Output-Metrics)
 * [Definition of Distances](https://github.com/gkdalcin/GAUS/wiki/Definition-of-Distances)
+* [Nomenclature of Output Columns](https://github.com/gkdalcin/GAUS/wiki/Nomenclature-of-Output-Columns)
