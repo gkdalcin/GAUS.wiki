@@ -7,3 +7,7 @@ As described in the section on how to [Execute an Analysis](https://github.com/g
 <p align="center">
 <img src="https://github.com/gkdalcin/images/blob/main/metrics-07.png" width="650">
 </p>
+
+<p align="center">
+Previous Section: <a href="https://github.com/gkdalcin/GAUS/wiki/How-the-Analysis-Radius-Works">How Analysis Radius Works</a>
+</p>
