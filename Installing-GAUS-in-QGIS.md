@@ -40,7 +40,7 @@ Finally, you should see in the _Scripts_ tab of the Toolbox a new tab called _GA
 <img src="https://github.com/gkdalcin/images/blob/main/instructions-07.png" width="650">
 </p>
 
-Now GAUS is available to be used in QGIS, and you can run analyzes as shown in the _Executing an Analysis with GAUS_ section.
+Now GAUS is available to be used in QGIS, and you can run analyzes as shown in the [Executing an Analysis with GAUS](https://github.com/gkdalcin/GAUS/wiki/Executing-an-Analysis-with-GAUS-(Points-and-Lines)) section.
 
 <p align="center">
 Previous Section: <a href="https://github.com/gkdalcin/GAUS/wiki/Preparing-Input-Shapefiles">Preparing Input Shapefiles</a>
