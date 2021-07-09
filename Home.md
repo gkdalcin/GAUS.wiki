@@ -9,8 +9,8 @@ The latest version of GAUS can be downloaded at: XXXXXX
 In the following links, you can follow the step-by-step tutorial of how to use GAUS:
 * [Preparing Input Shapefiles](https://github.com/gkdalcin/GAUS/wiki/Preparing-Input-Shapefiles)
 * [Installing GAUS in QGIS](https://github.com/gkdalcin/GAUS/wiki/Installing-GAUS-in-QGIS)
-* [Executing an Analysis with GAUS (Points + Lines)](https://github.com/gkdalcin/GAUS/wiki/Executing-an-Analysis-with-GAUS-(Points-and-Lines))
-* [Executing an Analysis with GAUS (Only Lines)](https://github.com/gkdalcin/GAUS/wiki/Executing-an-Analysis-with-GAUS-(Only-Lines))
+* [Executing an Analysis with GAUS (Points + Lines Systems)](https://github.com/gkdalcin/GAUS/wiki/Executing-an-Analysis-with-GAUS-(Points-and-Lines))
+* [Executing an Analysis with GAUS (Systems Only Composed of Lines)](https://github.com/gkdalcin/GAUS/wiki/Executing-an-Analysis-with-GAUS-(Only-Lines))
 * [Definition of GAUS Output Metrics](https://github.com/gkdalcin/GAUS/wiki/Definition-of-GAUS-Output-Metrics)
-* [Definition of Distances](https://github.com/gkdalcin/GAUS/wiki/Definition-of-Distances)
+* [How Distances are Computed](https://github.com/gkdalcin/GAUS/wiki/Definition-of-Distances)
 * [Nomenclature of Output Columns](https://github.com/gkdalcin/GAUS/wiki/Nomenclature-of-Output-Columns)
