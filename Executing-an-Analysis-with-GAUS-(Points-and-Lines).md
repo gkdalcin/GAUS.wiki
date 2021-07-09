@@ -45,3 +45,10 @@ By changing the symbology configuration of the Points shapefile, you can visuali
 <p align="center">
 <img src="https://github.com/gkdalcin/images/blob/main/analysis-05.png" width="650">
 </p>
+
+<p align="center">
+Previous Section: <a href="https://github.com/gkdalcin/GAUS/wiki/Installing-GAUS-in-QGIS">Installing GAUS in QGIS</a>
+</p>
+<p align="center">
+Next Section: <a href="https://github.com/gkdalcin/GAUS/wiki/Executing-an-Analysis-with-GAUS-(Only-Lines)">Executing an Analysis (Only Lines)</a>
+</p>
