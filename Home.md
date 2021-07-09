@@ -4,7 +4,7 @@ GAUS is a set of scripts for calculating configurational metrics in QGIS that wa
 
 In order to use GAUS, you have to load its pair of Python scripts into QGIS, enabling you to use the QGIS interface to perform a custom set of calculations. To execute the analysis with GAUS, you are required to insert as input files the shapefiles representing a city's road network. The output consists of the calculated metrics values, which are added to the shapefile attributes table.
 
-The latest version of GAUS can be downloaded at: XXXXXX
+The latest version of GAUS can be downloaded [HERE](https://github.com/gkdalcin/GAUS/tree/main/v1.1)
 
 In the following links, you can follow the step-by-step tutorial of how to use GAUS:
 * [Preparing Input Shapefiles](https://github.com/gkdalcin/GAUS/wiki/Preparing-Input-Shapefiles)
