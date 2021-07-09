@@ -46,5 +46,5 @@ Now GAUS is available to be used in QGIS, and you can run analyzes as shown in t
 Previous Section: <a href="https://github.com/gkdalcin/GAUS/wiki/Preparing-Input-Shapefiles">Preparing Input Shapefiles</a>
 </p>
 <p align="center">
-Next Section: <a href="https://github.com/gkdalcin/GAUS/wiki/Executing-an-Analysis-with-GAUS-(Points-and-Lines)">Preparing Input Shapefiles</a>
+Next Section: <a href="https://github.com/gkdalcin/GAUS/wiki/Executing-an-Analysis-with-GAUS-(Points-and-Lines)">Executing an Analysis (Points and Lines)</a>
 </p>
