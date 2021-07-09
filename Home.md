@@ -15,3 +15,5 @@ In the following links, you can follow the step-by-step tutorial of how to use G
 * [How Distances are Computed](https://github.com/gkdalcin/GAUS/wiki/Definition-of-Distances)
 * [How the Analysis Radius Works](https://github.com/gkdalcin/GAUS/wiki/How-the-Analysis-Radius-Works)
 * [Nomenclature of Output Columns](https://github.com/gkdalcin/GAUS/wiki/Nomenclature-of-Output-Columns)
+
+Contact Emails: gkdalcin@gmail.com / guilherme.dalcin@ufrgs.br
