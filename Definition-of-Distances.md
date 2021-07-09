@@ -1,0 +1,5 @@
+In GAUS, distances between entities are always measured on the system geometry. In addition, the distance value is modified by the impedance of the lines that are part of the path between the entities. Considering such issues, the distance between two neighbouring entities is defined according to the diagram below.
+
+<p align="center">
+<img src="https://github.com/gkdalcin/images/blob/main/metrics-01.png" width="650">
+</p>
