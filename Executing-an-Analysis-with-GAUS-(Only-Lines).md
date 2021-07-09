@@ -45,3 +45,10 @@ By changing the symbology configuration of the Lines shapefile, you can visualis
 <p align="center">
 <img src="https://github.com/gkdalcin/images/blob/main/analysis-10.png" width="650">
 </p>
+
+<p align="center">
+Previous Section: <a href="https://github.com/gkdalcin/GAUS/wiki/Executing-an-Analysis-with-GAUS-(Points-and-Lines)">Executing an Analysis (Points and Lines)</a>
+</p>
+<p align="center">
+Next Section: <a href="https://github.com/gkdalcin/GAUS/wiki/Executing-an-Analysis-with-GAUS-(Only-Lines)">Executing an Analysis (Only Lines)</a>
+</p>
