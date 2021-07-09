@@ -5,3 +5,10 @@ In GAUS, distances between entities are always measured on the system geometry. 
 </p>
 
 The distance between non-neighbouring entities is equal to the sum of the distances between all pairs of neighbouring entities that are part of the path between them.
+
+<p align="center">
+Previous Section: <a href="https://github.com/gkdalcin/GAUS/wiki/Definition-of-GAUS-Output-Metrics">Definition of GAUS Output Metrics</a>
+</p>
+<p align="center">
+Next Section: <a href="https://github.com/gkdalcin/GAUS/wiki/How-the-Analysis-Radius-Works">How the Analysis Radius Works</a>
+</p>
