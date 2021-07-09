@@ -50,5 +50,5 @@ By changing the symbology configuration of the Lines shapefile, you can visualis
 Previous Section: <a href="https://github.com/gkdalcin/GAUS/wiki/Executing-an-Analysis-with-GAUS-(Points-and-Lines)">Executing an Analysis (Points and Lines)</a>
 </p>
 <p align="center">
-Next Section: <a href="https://github.com/gkdalcin/GAUS/wiki/Executing-an-Analysis-with-GAUS-(Only-Lines)">Executing an Analysis (Only Lines)</a>
+Next Section: <a href="https://github.com/gkdalcin/GAUS/wiki/Definition-of-GAUS-Output-Metrics">Definition of GAUS Output Metrics</a>
 </p>
