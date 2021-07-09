@@ -3,3 +3,5 @@ In GAUS, distances between entities are always measured on the system geometry. 
 <p align="center">
 <img src="https://github.com/gkdalcin/images/blob/main/metrics-01a.png" width="650">
 </p>
+
+The distance between non-neighbouring entities is equal to the sum of the distances between all pairs of neighbouring entities that are part of the path between them.
