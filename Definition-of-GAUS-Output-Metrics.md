@@ -35,3 +35,10 @@ GAUS computes eight configurational metrics: Accessibility, Betweenness Centrali
 **REACH:** it is the number of entities within the user-defined analysis radius in relation to the analysed entity. 
 
 **CONNECTIVITY:** it is the number of entities that are connected to the analysed entity. 
+
+<p align="center">
+Previous Section: <a href="https://github.com/gkdalcin/GAUS/wiki/Executing-an-Analysis-with-GAUS-(Only-Lines)">Executing an Analysis (Only Lines)</a>
+</p>
+<p align="center">
+Next Section: <a href="https://github.com/gkdalcin/GAUS/wiki/Definition-of-Distances">Definition of Distances</a>
+</p>
