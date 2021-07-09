@@ -7,3 +7,10 @@ The analysis radius is a user-defined parameter, as described in the section on 
 <p align="center">
 <img src="https://github.com/gkdalcin/images/blob/main/Instrucoes%20Scripts-07.png" width="650">
 </p>
+
+<p align="center">
+Previous Section: <a href="https://github.com/gkdalcin/GAUS/wiki/Definition-of-Distances">How Distances are Computed</a>
+</p>
+<p align="center">
+Next Section: <a href="https://github.com/gkdalcin/GAUS/wiki/Nomenclature-of-Output-Columns">Nomenclature of Output Columns</a>
+</p>
