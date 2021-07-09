@@ -9,3 +9,4 @@ In the following links, you can follow the step-by-step tutorial of how to use G
 * [Installing GAUS in QGIS](https://github.com/gkdalcin/GAUS/wiki/Installing-GAUS-in-QGIS)
 * [Executing an Analysis with GAUS (Points + Lines)](https://github.com/gkdalcin/GAUS/wiki/Executing-an-Analysis-with-GAUS-(Points-and-Lines))
 * [Executing an Analysis with GAUS (Only Lines)](https://github.com/gkdalcin/GAUS/wiki/Executing-an-Analysis-with-GAUS-(Only-Lines))
+* [Definition of Distances](https://github.com/gkdalcin/GAUS/wiki/Definition-of-Distances)
