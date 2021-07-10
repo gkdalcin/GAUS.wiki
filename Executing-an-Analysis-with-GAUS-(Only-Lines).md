@@ -12,19 +12,19 @@ As a result, the GAUS parameter setting window will open.
 
 Before running the analysis, you must fill in the parameters in this window as defined below.
 
-In the **Lines** field, you must indicate the shapefile that contains the geometry of the lines of the system to be analysed.
+In the **Lines** field, you must indicate the shapefile that contains the geometry of the analysed network lines.
 
-The **Analysis Type** field indicates how the distance between lines will be computed. In topological analyses, the distance is considered equal to one unit of distance between each pair of neighbouring lines. In geodetic analysis, the actual distances measured in QGIS between the centroids of adjacent lines are used.
+The **Analysis Type** field indicates how the distance between lines will be computed. In topological analyses, the distance is considered equal to 1 between each pair of neighbouring lines. In geodetic analysis, the actual distances measured in QGIS between the centroids of adjacent lines are used (Also see [How Distances are Computed](https://github.com/gkdalcin/GAUS/wiki/Definition-of-Distances)).
 
-In the **Metrics to be Computed** field, you must select at least one of the metrics that GAUS calculates.
+In the **Metrics to be Computed** field, you must select at least one of the metrics to be calculated in the analysis. If you choose just a few metrics, the analysis will execute faster, and it will request less space in RAM. On the other hand, if you select all of the metrics, GAUS will only have to compute the shortest paths of the system only once, and this is the step of the analysis that takes the most time.
 
 In the **Rule for Connecting Lines**, you must select if lines are connected when their ends are overlapping or when they cross each other, as described in the [Preparing Input Shapefiles](https://github.com/gkdalcin/GAUS/wiki/Preparing-Input-Shapefiles) section.
 
-In the **Analysis Radius** field, you can indicate the maximum distance that a pair of lines can present for them to be considered in the analysis. Using the default value (0.0), all pairs of points are considered regardless of their distance.
+In the **Analysis Radius** field, you can indicate the maximum distance that a pair of lines can present for them to be considered in the analysis. When using the default value (0.0), all pairs of points are considered regardless of their distance. Lower values of analysis radius will make the analysis run faster and request less space in RAM. Also, see [How the Analysis Radius is Computed](https://github.com/gkdalcin/GAUS/wiki/How-the-Analysis-Radius-Works).
 
 In the **Impedance of Lines** field - which is optional - you can select a field from the Lines shapefile containing a numerical value for each line that will multiply its distance (regardless if the analysis is topological or geodetic). If you leave this field blank, all impedances will be defined as 1.
 
-In the **Load, Supply and Demand in Lines** fields, you can select a field from the Lines shapefile to act as a weighting for the metrics calculation.
+In the **Load, Supply and Demand in Lines** fields, you can select a field from the Lines shapefile to act as a weighting for the metrics calculation. When choosing multiple attributes for one of the fields, the corresponding variable will be equal to the sum of the values in all selected fields.
 
 The **Create New Shapefile for Results?** enables you to choose a directory inside your computer where a new shapefile will be saved containing the analysis results. If you leave this field blank, the results will be inserted in the input Lines shapefile attributes table.
 
