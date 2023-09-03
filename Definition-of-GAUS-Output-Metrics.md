@@ -5,7 +5,7 @@ The calculation of all these metrics is based on the computation of the shortest
 **ACCESSIBILITY:** It is the sum of the inverse of the distances from an entity (line or point) to all others in the system.
 
 <p align="center">
-<img src="https://github.com/gkdalcin/images/blob/main/metrics-02a.png" width="650">
+<img src="https://github.com/gkdalcin/images/blob/main/updated_metrics-02.png" width="650">
 </p>
 
 **BETWEENNESS:** considering every possible pair of entities in the system, it is the number of times that an entity is part of the shortest path between two entities. 
